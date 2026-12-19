@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "diamondeconomy",
+  "version": "${version}",
+  "name": "DiamondEconomy",
+  "description": "Экономика сервера с телефоном: рынок, скупщик, переводы, договоры, суд, налоги, казино, ранги.",
+  "authors": ["Multitool"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ru.multitool.deco.EconomyMod"],
+    "client": ["ru.multitool.deco.client.PhoneClient"]
+  },
+  "mixins": [
+    "diamondeconomy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}

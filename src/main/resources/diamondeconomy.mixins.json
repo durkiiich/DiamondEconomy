@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "ru.multitool.deco.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "PhoneDropLivingMixin",
+    "PhoneDropMixin",
+    "PhoneMoveMixin",
+    "PhoneSlotMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
